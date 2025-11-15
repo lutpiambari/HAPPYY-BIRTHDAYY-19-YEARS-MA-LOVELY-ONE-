@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Happy 19th Birthday My Love</title>
+<style>
+        /* readable font */
+        body, h1, p, div {
+            font-family: 'Poppins', 'Arial', sans-serif;
+        }
+    * {margin:0; padding:0; box-sizing:border-box; font-family:'Poppins', sans-serif;}
+    body {
+        background: linear-gradient(135deg, #ffd6ec, #ffadd6, #ff9fce);
+        min-height: 100vh;
+        display:flex; flex-direction:column; align-items:center; justify-content:center;
+        padding:20px; position:relative; overflow:hidden;
+    }
+    .floating-heart {
+        position:absolute; color:rgba(255,255,255,0.8); font-size:22px;
+        animation: float 12s infinite linear;
+    }
+    @keyframes float {
+        0% {transform:translateY(100vh) rotate(0); opacity:0}
+        10%,90% {opacity:1}
+        100% {transform:translateY(-120px) rotate(360deg); opacity:0}
+    }
+
+    .container {max-width:900px; width:100%; display:flex; flex-direction:column; align-items:center; z-index:5;}
+
+    /* Cute envelope */
+    .envelope {width:320px; height:210px; position:relative; cursor:pointer; transition:0.4s;}
+    .envelope:hover {transform:scale(1.05);}
+    .front {position:absolute; inset:0; background:#ff4d94; border-radius:12px; box-shadow:0 6px 18px rgba(0,0,0,0.25);}
+    .flap {position:absolute; top:0; left:0; width:0; height:0;
+        border-left:160px solid transparent;
+        border-right:160px solid transparent;
+        border-bottom:110px solid #ff2f80;
+        transform-origin:top; transition:transform 0.8s;
+    }
+    .envelope.open .flap {transform:rotateX(180deg);}    
+    .heart {position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); font-size:55px; animation:beat 1.3s infinite;}
+    @keyframes beat {0%,100%{transform:translate(-50%,-50%) scale(1);} 50%{transform:translate(-50%,-50%) scale(1.12);} }
+
+    /* Letter */
+    .letter {
+        background:white;
+        padding:30px;
+        border-radius:18px;
+        box-shadow:0 12px 30px rgba(0,0,0,0.2);
+        width:90%; max-width:780px;
+        opacity:0; transform:translateY(40px) scale(0.8);
+        transition:1s; display:none;
+    }
+    .letter.open {display:block; opacity:1; transform:translateY(0) scale(1);}    
+
+    h1 {text-align:center; color:#ff0f78; font-size:2.8rem; margin-bottom:12px;}
+    .hearts {text-align:center; font-size:2.2rem; margin:10px 0; animation:pulse 1.5s infinite;}
+    @keyframes pulse {0%{transform:scale(1);}50%{transform:scale(1.1);}100%{transform:scale(1);} }
+
+    /* Photo */
+    .photo-frame {
+        width:170px; height:170px;
+        border:6px solid #ff6eb4;
+        border-radius:14px;
+        margin:18px auto;
+        overflow:hidden;
+        box-shadow:0 6px 16px rgba(0,0,0,0.25);
+        background:white;
+    }
+    .photo-frame img {width:100%; height:100%; object-fit:cover;}
+
+    .message {background:#ffe6f4; padding:20px; border-left:6px solid #ff6eb4; border-radius:14px; font-size:1.1rem; margin-top:15px; line-height:1.6;}
+    .highlight {color:#ff0f78; font-weight:600;}
+
+    .footer {text-align:center; margin-top:20px; color:#ff4d94; font-style:italic; font-size:1rem;}
+
+    .instructions {margin-top:20px; font-size:1.2rem; color:#8a1a50; animation:blink 2s infinite;}
+    @keyframes blink {0%,100%{opacity:1;}50%{opacity:0.6;}}
+</style>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<div id="bgHearts"></div>
+
+<div class="container">
+    <div class="envelope" id="env">
+        <div class="front"></div>
+        <div class="flap"></div>
+        <div class="heart">💌</div>
+    </div>
+
+    <div class="letter" id="let">
+        <h1>Happy 19th Birthday, My Love! 🎉💗</h1>
+        <div class="hearts">💖🎀✨💝</div>
+
+        <div class="photo-frame">
+            <img src="data:image/jpeg;base64,REPLACE_IMG" />
+        </div>
+
+        <div class="message">
+            <p>happy 19th birthdayyy my cutest, sweetest, most adorable princesss ❣️💋💋</p>
+            <p>today is all about <span class="highlight">you</span> — the girl who makes every day brighter, softer, warmer 😚💞</p>
+            <p>mahal ko, look at you… so pretty, so charming, so huggable, so kissable 🤭💗</p>
+            <p>i swear the universe smiled the day you were born, kasi it created someone so precious, so lovable, so perfect to love 😚✨</p>
+            <p>and babyy, i’m sooo proud of you — sobra sobra talaga 😚💞</p>
+            <p>your kindness, your beauty, your laughter, your lambing… everything about you feels like magic in my chest 🎇💗</p>
+
+            <p>and for today… i pray for you with all my heart —</p>
+            <p class="highlight">may your 19th year be full of blessings, healing, peace, joy, love, and moments that make your heart glow ❣️✨</p>
+            <p>may you stay protected, guided, and surrounded by warmth and good people 😚💞</p>
+            <p>may all your dreams become closer, may your smile stay bright, may your days stay soft 💗🌸</p>
+
+            <p>and whenever life feels heavy… always remember you can run to me. i’ll hold you gently, softly, lovingly — always 😚❣️</p>
+
+            <p>happy birthday again my lovee, my princesss, my favorite girl in the whole world 😚💗💋</p>
+            <p>mwuaaah mwuaaah mwuaaahhh babyyy 😚💋💞</p>
+        </div>
+
+        <div class="hearts">💖🎂🎉💝</div>
+        <div class="footer">made with all my love, just for you 💕</div>
+    </div>
+
+    <div class="instructions">Tap the envelope, babyy 💝</div>
+</div>
+
+<script>
+    const hearts = document.getElementById('bgHearts');
+    for(let i=0;i<18;i++){
+        let h=document.createElement('div');
+        h.className='floating-heart';
+        h.innerHTML='💖';
+        h.style.left=Math.random()*100+'vw';
+        h.style.animationDelay=Math.random()*10+'s';
+        hearts.appendChild(h);
+    }
+
+    const env=document.getElementById('env');
+    const lettr=document.getElementById('let');
+
+    env.onclick=()=>{
+        env.classList.add('open');
+        setTimeout(()=>{
+            lettr.classList.add('open');
+            env.style.opacity='0';
+            env.style.pointerEvents='none';
+        },900);
+    }
+</script>
+    <!-- Updated Photo Frame with Image -->
+    <div class="photo-frame">
+        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAx" style="width:100%; height:100%; object-fit:cover;" />
+    </div>
+</body>
+</html>
